@@ -21,6 +21,8 @@ React 19, Vite, Tailwind CSS 4 and React Draggable.
 
 ## Run it
 
+You need Node.js 20.19 or newer in the 20 series, or 22.12 or newer.
+
 ```bash
 npm install
 npm run dev
